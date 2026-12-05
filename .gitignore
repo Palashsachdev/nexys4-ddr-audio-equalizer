@@ -1,0 +1,26 @@
+# Vivado generated files
+.Xil/
+.cache/
+.hw/
+.ip_user_files/
+.sim/
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.dcp
+*.bit
+*.ltx
+*.runs/
+*.gen/
+*.srcs/
+*.xpr
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep generated deliverables out of source control unless intentionally added
