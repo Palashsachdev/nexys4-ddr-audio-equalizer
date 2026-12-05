@@ -120,6 +120,13 @@ For a large video, consider using a GitHub Release or Git LFS rather than commit
 - [`docs/verilog_source_reference.docx`](docs/verilog_source_reference.docx) — original Word document from which the RTL and testbench files were separated.
 - [`docs/PROJECT_STATUS.md`](docs/PROJECT_STATUS.md) — list of source assets still needed for a reproducible Vivado build.
 
+## Acknowledgements
+
+We would like to sincerely thank **Prof. Yash Agrawal** for his mentorship, 
+guidance, and valuable feedback throughout this project. His support played 
+an important role in the design and implementation of this FPGA-based 
+three-band audio equalizer.
+
 ## Contributors
 
 - Yash Judal
